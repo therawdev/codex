@@ -50,6 +50,16 @@ Run `codex` and select **Sign in with ChatGPT**. We recommend signing into your 
 
 You can also use Codex with an API key, but this requires [additional setup](https://developers.openai.com/codex/auth#sign-in-with-an-api-key).
 
+## Web application
+
+A Next.js-based web app wrapper is available in [`codex-web/`](./codex-web).
+
+```shell
+cd codex-web
+pnpm install
+pnpm dev
+```
+
 ## Docs
 
 - [**Codex Documentation**](https://developers.openai.com/codex)
